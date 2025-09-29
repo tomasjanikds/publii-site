@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://tomasjanikds.github.io/publii-site/sitemap.xml

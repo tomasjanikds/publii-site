@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Test</title>
+    <link href="https://tomasjanikds.github.io/publii-site/feed.xml" rel="self" />
+    <link href="https://tomasjanikds.github.io/publii-site" />
+    <updated>2025-09-29T11:21:44+02:00</updated>
+    <author>
+        <name>Tom</name>
+    </author>
+    <id>https://tomasjanikds.github.io/publii-site</id>
+
+    <entry>
+        <title>Blog post B</title>
+        <author>
+            <name>Tom</name>
+        </author>
+        <link href="https://tomasjanikds.github.io/publii-site/blog-post-b/"/>
+        <id>https://tomasjanikds.github.io/publii-site/blog-post-b/</id>
+
+        <updated>2025-09-29T11:21:44+02:00</updated>
+            <summary>
+                <![CDATA[
+                    A 3‑minute grounding practice for anxious moments When anxiety spikes, short grounding exercises can help you regain steadiness. Try this:&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h2 id="a-3minute-grounding-practice-for-anxious-moments">A 3‑minute grounding practice for anxious moments</h2>
+<p>When anxiety spikes, short grounding exercises can help you regain steadiness. Try this:</p><ul>
+<li><p><strong>Minute 1 — Orient</strong><br>Look around and name five neutral objects you can see. Let your eyes rest on stable shapes.</p></li>
+<li><p><strong>Minute 2 — Breathe</strong><br>Inhale through the nose for 4, exhale through the mouth for 6. Repeat six times.</p></li>
+<li><p><strong>Minute 3 — Engage the senses</strong><br>Notice one thing you can feel (e.g., feet on the floor), one thing you can hear, and one thing you can smell or taste.</p></li>
+</ul>
+<p>If helpful, jot a note about what you were doing, thinking, or feeling before the spike. Patterns become clearer over time.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Blog post A</title>
+        <author>
+            <name>Tom</name>
+        </author>
+        <link href="https://tomasjanikds.github.io/publii-site/blog-post-a/"/>
+        <id>https://tomasjanikds.github.io/publii-site/blog-post-a/</id>
+
+        <updated>2025-09-29T11:21:33+02:00</updated>
+            <summary>
+                <![CDATA[
+                    What to expect in your first therapy session Starting therapy can feel uncertain. Here’s how a first session usually works&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h2 id="what-to-expect-in-your-first-therapy-session">What to expect in your first therapy session</h2>
+<p>Starting therapy can feel uncertain. Here’s how a first session usually works in my practice:</p><ol>
+<li><p><strong>We clarify your goals</strong><br>What would you like to be different in a few months? Your answers guide our plan.</p></li>
+<li><p><strong>We map the problem</strong><br>We’ll discuss recent patterns—thoughts, feelings, behaviors—and what helps or worsens them.</p></li>
+<li><p><strong>We agree on a plan</strong><br>You’ll hear a brief, plain‑language summary of how we might work together (e.g., CBT, ACT) and what you can expect between sessions.</p></li>
+<li><p><strong>We handle logistics</strong><br>Scheduling, fees, cancellation policy, and whether in‑person or online suits you best.</p></li>
+</ol>
+<p>You don’t have to prepare perfectly; a few notes on what brought you here are enough. If we’re not the right fit, I’m happy to suggest alternatives.</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
